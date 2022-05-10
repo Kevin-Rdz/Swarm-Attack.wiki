@@ -1,4 +1,4 @@
-1.	VISIÓN GENERAL 
+1.	[VISION GENERAL](Visión General) 
 a)	Descripción 
 Swarm Attack es un juego de combate con una temática de acción y aventura. El jugador controla a su personaje (protagonista) cuyo objetivo es acabar con los enemigos (insectos) y evitar los obstáculos para lograr subir de nivel. El ambiente del juego estará basado en las plataformas, haciendo que en cada una se encuentren tanto como enemigos, como distintos poderes especiales que te ayudarán en la misión. El objetivo final es llegar al nivel del jefe y derrotarlo.
 b)	¿Cómo describiría el género?
